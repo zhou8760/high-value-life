@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#173b35">
+<title>高性价比人生｜个人决策手册</title>
+<style>
+:root{--bg:#f4f6f2;--card:#fff;--ink:#1e2925;--muted:#69766f;--line:#e2e8e2;--green:#1d6652;--green2:#e7f1eb;--gold:#a66b24;--red:#a34e45;--shadow:0 8px 26px rgba(31,55,44,.07)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif}
+button,input,select,textarea{font:inherit}button{cursor:pointer}.shell{max-width:1080px;margin:auto;padding:18px 18px 90px}.hero{background:linear-gradient(130deg,#173b35,#286c58);color:#fff;border-radius:24px;padding:26px 25px;box-shadow:var(--shadow);position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:230px;height:230px;border:1px solid #ffffff25;border-radius:50%;right:-70px;top:-105px;box-shadow:0 0 0 25px #ffffff0d,0 0 0 55px #ffffff09}.eyebrow{font-size:12px;letter-spacing:2px;color:#c4ddd0}.hero h1{font-size:clamp(27px,5vw,40px);line-height:1.2;margin:10px 0}.hero p{color:#dcebe3;margin:0;max-width:620px}.hero-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}.btn{border:0;border-radius:12px;padding:10px 15px;font-weight:650;background:var(--green);color:#fff}.btn.light{background:#ffffff;color:#194b3d}.btn.ghost{background:#edf3ef;color:#285b4b}.btn.outline{background:transparent;color:var(--green);border:1px solid var(--line)}.btn.danger{background:#f8eae8;color:var(--red)}.tabs{display:flex;gap:7px;overflow:auto;padding:16px 0 12px;position:sticky;top:0;background:var(--bg);z-index:4}.tab{white-space:nowrap;border:1px solid var(--line);border-radius:999px;padding:8px 14px;background:#fff;color:var(--muted)}.tab.active{background:var(--green);color:#fff;border-color:var(--green)}.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:var(--shadow)}.span-12{grid-column:span 12}.span-8{grid-column:span 8}.span-7{grid-column:span 7}.span-6{grid-column:span 6}.span-5{grid-column:span 5}.span-4{grid-column:span 4}.section-title{font-size:20px;margin:0 0 4px}.sub{color:var(--muted);font-size:13px;margin:0 0 15px}.stat{font-size:28px;font-weight:750;letter-spacing:-1px}.muted{color:var(--muted)}.pill{display:inline-flex;padding:4px 9px;border-radius:99px;background:var(--green2);color:var(--green);font-size:12px;font-weight:650}.quick{display:flex;align-items:center;gap:12px}.quick .ico{width:42px;height:42px;display:grid;place-items:center;border-radius:13px;background:var(--green2);font-size:21px}.field{margin:12px 0}.field label{display:block;font-weight:650;font-size:13px;margin-bottom:6px}.field input,.field select,.field textarea{width:100%;border:1px solid var(--line);border-radius:11px;padding:11px 12px;background:#fff;color:var(--ink);outline-color:#75a58f}.field textarea{min-height:82px;resize:vertical}.row{display:flex;justify-content:space-between;align-items:center;gap:12px}.score-row{display:grid;grid-template-columns:1fr auto;align-items:center;gap:6px;margin:14px 0}.score-row input{grid-column:1/-1;width:100%;accent-color:var(--green)}.score-num{font-weight:750;color:var(--green)}.result{background:#f0f6f1;border:1px solid #dce9df;border-radius:14px;padding:15px;margin-top:14px}.result h3{margin:5px 0;font-size:25px}.bar{height:9px;background:#dce6df;border-radius:99px;overflow:hidden}.bar span{display:block;height:100%;background:var(--green);border-radius:99px}.item{padding:13px 0;border-bottom:1px solid var(--line)}.item:last-child{border:0}.item h3{font-size:15px;margin:0 0 4px}.item p{margin:0;color:var(--muted);font-size:13px}.list-actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:9px}.small{font-size:12px}.empty{text-align:center;padding:30px;color:var(--muted)}.check{display:flex;gap:9px;align-items:flex-start;padding:9px 0;border-bottom:1px solid var(--line)}.check input{margin-top:5px;accent-color:var(--green)}.footer{text-align:center;color:var(--muted);font-size:12px;padding:25px 0}.hide{display:none!important}.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#203b32;color:#fff;padding:10px 16px;border-radius:99px;z-index:10;box-shadow:var(--shadow)}
+@media(max-width:700px){.shell{padding:12px 12px 80px}.hero{padding:22px 19px}.span-8,.span-7,.span-6,.span-5,.span-4{grid-column:span 12}.card{padding:15px}.tabs{margin:0 -12px;padding:12px;top:0}.hero-actions .btn{flex:1}.row.mobile-stack{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header class="hero">
+  <div class="eyebrow">PERSONAL DECISION SYSTEM · V1.0</div>
+  <h1>高性价比人生<br>个人决策手册</h1>
+  <p>把有限的金钱、时间和精力，投入到真正重要的事情上。记录选择、比较方案、持续复盘。</p>
+  <div class="hero-actions">
+    <button class="btn light" onclick="showTab('决策分析')">＋ 开始一项决策</button>
+    <button class="btn" style="background:#ffffff22;border:1px solid #ffffff55" onclick="showTab('我的档案')">查看我的档案</button>
+  </div>
+</header>
+
+<nav class="tabs" id="tabs">
+  <button class="tab active" data-tab="总览">总览</button>
+  <button class="tab" data-tab="决策分析">决策分析</button>
+  <button class="tab" data-tab="知识卡片">知识卡片</button>
+  <button class="tab" data-tab="决策记录">决策记录</button>
+  <button class="tab" data-tab="每周复盘">每周复盘</button>
+  <button class="tab" data-tab="我的档案">我的档案</button>
+</nav>
+
+<main>
+<section id="总览" class="panel">
+  <div class="grid">
+    <div class="card span-4"><div class="muted small">累计决策</div><div class="stat" id="statDecisions">0</div><div class="muted small">把重要选择变成可复盘的经验</div></div>
+    <div class="card span-4"><div class="muted small">已完成复盘</div><div class="stat" id="statReviews">0</div><div class="muted small">从结果中持续校准判断</div></div>
+    <div class="card span-4"><div class="muted small">知识卡片</div><div class="stat">18</div><div class="muted small">覆盖六大生活领域</div></div>
+    <div class="card span-8">
+      <h2 class="section-title">六大决策领域</h2><p class="sub">遇到问题时，先归类，再分析。</p>
+      <div class="grid">
+        <div class="span-6 quick"><div class="ico">♥</div><div><b>健康管理</b><div class="small muted">身体、睡眠、运动、医疗</div></div></div>
+        <div class="span-6 quick"><div class="ico">⌂</div><div><b>家庭与教育</b><div class="small muted">家庭保障、育儿、教育</div></div></div>
+        <div class="span-6 quick"><div class="ico">◇</div><div><b>消费与生活</b><div class="small muted">购买、住房、旅行、效率</div></div></div>
+        <div class="span-6 quick"><div class="ico">↗</div><div><b>职业与成长</b><div class="small muted">技能、转型、时间配置</div></div></div>
+        <div class="span-6 quick"><div class="ico">⚒</div><div><b>创业与副业</b><div class="small muted">需求验证、产品、现金流</div></div></div>
+        <div class="span-6 quick"><div class="ico">▤</div><div><b>投资与资产</b><div class="small muted">风险、回报、长期积累</div></div></div>
+      </div>
+    </div>
+    <div class="card span-4">
+      <h2 class="section-title">五条底层原则</h2><p class="sub">做决定前，快速检查。</p>
+      <div class="item"><h3>01 健康优先</h3><p>身体是所有计划的基础资产。</p></div>
+      <div class="item"><h3>02 风险优先</h3><p>先避免不可承受的损失。</p></div>
+      <div class="item"><h3>03 长期主义</h3><p>重视复利，减少短期诱惑。</p></div>
+      <div class="item"><h3>04 机会成本</h3><p>每个选择都意味着放弃其他选择。</p></div>
+      <div class="item"><h3>05 小步试错</h3><p>先验证，再扩大投入。</p></div>
+    </div>
+    <div class="card span-12">
+      <div class="row"><div><h2 class="section-title">最近的决策</h2><p class="sub">所有记录保存在当前浏览器中。</p></div><button class="btn ghost" onclick="showTab('决策记录')">查看全部 →</button></div>
+      <div id="recentList" class="empty">还没有决策记录。试着分析人生中的第一个重要选择。</div>
+    </div>
+  </div>
+</section>
+
+<section id="决策分析" class="panel hide">
+  <div class="card">
+    <h2 class="section-title">决策分析器</h2><p class="sub">先写清楚要解决的问题，再评估成本、收益、风险和长期价值。评分是辅助工具，不是自动替你做决定。</p>
+    <div class="field"><label>决策名称 / 你正在考虑什么？</label><input id="dTitle" placeholder="例如：是否投入时间开发餐饮经营分析工具"></div>
+    <div class="field"><label>所属领域</label><select id="dCategory"><option>健康管理</option><option>家庭与教育</option><option>消费与生活</option><option>职业与成长</option><option selected>创业与副业</option><option>投资与资产</option></select></div>
+    <div class="field"><label>目标与背景</label><textarea id="dContext" placeholder="我想解决什么问题？为什么现在考虑？"></textarea></div>
+    <div class="field"><label>备选方案</label><textarea id="dOptions" placeholder="方案A：……&#10;方案B：……&#10;不行动：……"></textarea></div>
+    <div class="field"><label>五维评估（1—5分）</label></div>
+    <div id="sliders"></div>
+    <div class="field"><label>最坏情况 / 风险应对</label><textarea id="dRiskPlan" placeholder="最坏会发生什么？损失是否可承受？如何止损？"></textarea></div>
+    <div class="field"><label>下一步最小验证动作</label><textarea id="dNext" placeholder="例如：先访谈5位潜在客户，不先开发完整产品。"></textarea></div>
+    <div class="row mobile-stack"><button class="btn" onclick="evaluateDecision()">生成分析结果</button><span class="small muted">分析结果可保存到「决策记录」中。</span></div>
+    <div id="decisionResult"></div>
+  </div>
+</section>
+
+<section id="知识卡片" class="panel hide">
+  <div class="row mobile-stack"><div><h2 class="section-title">高性价比知识卡片</h2><p class="sub">按主题浏览，可搜索关键词。内容是基于书中讨论主题整理的学习摘要与应用提示，并非原书逐字摘录。</p></div><div class="field" style="min-width:220px;margin:0"><input id="knowledgeSearch" placeholder="搜索：风险、健康、创业……" oninput="renderKnowledge()"></div></div>
+  <div class="field"><select id="knowledgeCategory" onchange="renderKnowledge()"><option value="全部">全部领域</option><option>健康管理</option><option>家庭与教育</option><option>消费与生活</option><option>职业与成长</option><option>创业与副业</option><option>投资与资产</option><option>通用决策</option></select></div>
+  <div class="grid" id="knowledgeList"></div>
+</section>
+
+<section id="决策记录" class="panel hide">
+  <div class="row mobile-stack"><div><h2 class="section-title">我的决策档案</h2><p class="sub">记录当时的判断，之后用实际结果检验它。</p></div><button class="btn ghost" onclick="showTab('决策分析')">＋ 新建决策</button></div>
+  <div id="decisionList" class="card"></div>
+</section>
+
+<section id="每周复盘" class="panel hide">
+  <div class="card">
+    <h2 class="section-title">每周复盘</h2><p class="sub">每周花10分钟，检查自己是否把资源用在重要的事情上。</p>
+    <div class="field"><label>复盘日期</label><input id="reviewDate" type="date"></div>
+    <div id="weeklyChecks"></div>
+    <div class="field"><label>本周做得最好的一件事</label><textarea id="reviewGood"></textarea></div>
+    <div class="field"><label>本周最值得改进的一件事</label><textarea id="reviewImprove"></textarea></div>
+    <div class="field"><label>下周最重要的一个行动</label><textarea id="reviewNext"></textarea></div>
+    <button class="btn" onclick="saveReview()">保存本周复盘</button>
+  </div>
+  <div class="card" style="margin-top:14px"><h2 class="section-title">历史复盘</h2><div id="reviewList"></div></div>
+</section>
+
+<section id="我的档案" class="panel hide">
+  <div class="card">
+    <h2 class="section-title">我的个人决策档案</h2><p class="sub">数据默认只保存在当前设备的浏览器本地，不会自动上传服务器。</p>
+    <div class="item"><h3>导出备份</h3><p>把决策记录、每周复盘导出为JSON文件，换设备前请先备份。</p><div class="list-actions"><button class="btn" onclick="exportData()">导出我的数据</button></div></div>
+    <div class="item"><h3>恢复备份</h3><p>选择之前导出的JSON文件，恢复个人记录。</p><div class="list-actions"><input type="file" id="importFile" accept="application/json" onchange="importData(event)"></div></div>
+    <div class="item"><h3>安装到手机主屏幕</h3><p>在iPhone Safari中打开网页，点击「分享」→「添加到主屏幕」。安卓浏览器通常可从菜单中选择「添加到主屏幕」。</p></div>
+    <div class="item"><h3>清空本地数据</h3><p>此操作不可撤销，建议先导出备份。</p><div class="list-actions"><button class="btn danger" onclick="clearData()">清空全部数据</button></div></div>
+  </div>
+  <div class="card" style="margin-top:14px"><h2 class="section-title">使用说明与边界</h2><p class="muted">本工具用于个人思考、记录和复盘，不构成医疗、法律或投资建议。评分权重是帮助梳理问题的启发式模型，不是经过验证的预测算法。遇到高风险或专业问题，请结合可靠证据并咨询合格专业人士。</p></div>
+</section>
+</main>
+<div class="footer">高性价比人生 · 个人决策手册 V1.0<br>重视长期价值，也给生活留出热爱与余地。</div>
+</div>
+<div id="toast" class="toast hide"></div>
+<script>
+const KEY='valueLifeDecision_v1';
+const dims=[
+ {id:'cost',name:'投入成本',hint:'金钱、时间、精力成本；越高越不利',reverse:true,weight:3},
+ {id:'benefit',name:'预期收益',hint:'解决问题的实际价值；越高越有利',reverse:false,weight:6},
+ {id:'risk',name:'潜在风险',hint:'失败概率与损失严重程度；越高越不利',reverse:true,weight:4},
+ {id:'long',name:'长期价值',hint:'能否积累能力、健康、关系或资产；越高越有利',reverse:false,weight:5},
+ {id:'opp',name:'机会成本',hint:'是否挤占更重要的选择；越高越不利',reverse:true,weight:2}
+];
+const cards=[
+['健康管理','先守住健康底线','不吸烟、减少酒精、规律运动、保证睡眠，是多数人可以主动管理的基础健康因素。','先选一项最容易持续的习惯，连续执行四周，再调整。'],
+['健康管理','预防优于补救','把健康管理拆成生活方式、适龄筛查、风险因素管理和及时就医，不要把体检项目越多等同于越好。','根据年龄、家族史和个人风险，与医生确定筛查项目。'],
+['健康管理','警惕健康消费陷阱','保健品、检测和治疗都要问：适应证是什么？证据质量如何？潜在伤害和费用是什么？','先明确要解决的健康问题，再核验证据和专业意见。'],
+['家庭与教育','家庭应急金','应急资金的价值不在于收益高，而在于突发情况时避免被迫借钱或低价变卖资产。','按家庭固定支出和收入稳定性，设定适合自己的备用金目标。'],
+['家庭与教育','教育投入看长期','教育投入要看孩子兴趣、身心状态、家庭时间与经济成本，不必把课程数量当作成长质量。','每个阶段保留休息、自由玩耍和亲子陪伴时间。'],
+['家庭与教育','家庭决策先沟通','重大支出、照护安排和职业变化会影响全家，应提前讨论目标、底线和分工。','把分歧拆成事实、担忧、底线和可试行方案。'],
+['消费与生活','总拥有成本','购买时的价格只是成本的一部分，还包括维护、耗材、能耗、维修和更换频率。','购买前估算三年总成本，并比较可靠性与售后。'],
+['消费与生活','为真正的需求付费','促销不等于省钱。只有原本需要、且价格和品质合适的购买，才是真正节省。','加入购物清单后等待一天，确认需求再下单。'],
+['消费与生活','时间也有价格','省钱若耗费大量时间、增加风险或影响家庭生活，未必划算。','比较方案时，同时记录金钱成本和时间成本。'],
+['职业与成长','技能要连接真实需求','学习的价值不只在知识量，还在能否解决实际问题、形成作品或提高工作效率。','选择一个具体问题，边学边做出可展示的成果。'],
+['职业与成长','小步转型','职业转型可以先用业余项目、访谈和短期试验验证，不必一开始就辞职或大额投入。','设置时间、预算和结果门槛，到期再决定是否加码。'],
+['职业与成长','减少低价值消耗','注意力是稀缺资源。持续的信息流可能挤占深度学习、运动和陪伴时间。','给信息消费设定固定时段，并安排替代活动。'],
+['创业与副业','先发现需求','产品不是从“我能做什么”开始，而是从“谁有一个愿意付费解决的问题”开始。','先访谈潜在客户，了解现有替代方案和真实付费意愿。'],
+['创业与副业','先卖再做大','在开发完整产品前，先用人工服务、原型或小范围试用验证价值。','拿到真实试用反馈或付费意向，再投入开发。'],
+['创业与副业','现金流比故事重要','收入、毛利、获客成本、复购和回款周期，决定生意能否持续。','每周跟踪收入、变动成本、固定成本和现金余额。'],
+['投资与资产','先理解风险','预期收益必须和可能亏损、流动性、期限及集中度一起评估。','先写下最坏情形和退出条件，再决定投入额度。'],
+['投资与资产','分散与长期纪律','不要把家庭财务安全押在单一资产、单一公司或单一判断上。','先明确资金用途和期限，再选择适配的风险水平。'],
+['通用决策','不行动也是一种选择','比较行动方案时，要把维持现状的成本、风险和收益也纳入比较。','至少列出行动A、行动B和暂不行动三种方案。']
+];
+let db=loadDB(), lastDecision=null;
+function loadDB(){try{return JSON.parse(localStorage.getItem(KEY))||{decisions:[],reviews:[]}}catch(e){return{decisions:[],reviews:[]}}}
+function persist(){localStorage.setItem(KEY,JSON.stringify(db));refresh()}
+function toast(s){let t=document.getElementById('toast');t.textContent=s;t.classList.remove('hide');setTimeout(()=>t.classList.add('hide'),2200)}
+function showTab(name){document.querySelectorAll('.panel').forEach(x=>x.classList.toggle('hide',x.id!==name));document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x.dataset.tab===name));window.scrollTo({top:0,behavior:'smooth'});if(name==='决策记录')renderDecisions();if(name==='每周复盘')renderReviews()}
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>showTab(b.dataset.tab)));
+function initSliders(){document.getElementById('sliders').innerHTML=dims.map(d=>`<div class="score-row"><label for="${d.id}">${d.name} <span class="muted small">— ${d.hint}</span></label><span class="score-num" id="${d.id}Val">3/5</span><input type="range" id="${d.id}" min="1" max="5" value="3" oninput="document.getElementById('${d.id}Val').textContent=this.value+'/5'"></div>`).join('')}
+function getScores(){let o={};dims.forEach(d=>o[d.id]=+document.getElementById(d.id).value);return o}
+function calc(s){let total=0,max=0;dims.forEach(d=>{total+=(d.reverse?6-s[d.id]:s[d.id])*d.weight;max+=5*d.weight});return Math.round(total/max*100)}
+function evaluateDecision(){
+ let title=document.getElementById('dTitle').value.trim();if(!title){toast('请先填写决策名称');return}
+ let s=getScores(),score=calc(s),verdict=score>=75?'值得优先尝试':score>=60?'适合小规模试验':score>=45?'需要进一步研究':'暂不建议投入';
+ let d={id:Date.now(),title,category:document.getElementById('dCategory').value,context:document.getElementById('dContext').value,options:document.getElementById('dOptions').value,scores:s,riskPlan:document.getElementById('dRiskPlan').value,next:document.getElementById('dNext').value,score,verdict,date:new Date().toLocaleDateString('zh-CN'),reviewed:false};
+ lastDecision=d;
+ document.getElementById('decisionResult').innerHTML=`<div class="result"><span class="pill">${verdict}</span><h3>${score} / 100</h3><div class="bar"><span style="width:${score}%"></span></div><p><b>建议：</b>${score>=75?'整体条件较好，可以优先推进；仍需核实关键假设并设置止损线。':score>=60?'不要一次性投入全部资源，先做一个小规模、可逆的验证。':score>=45?'找出最弱的维度，优化方案后重新评估。':'先保护现金流和时间，暂缓投入，重新确认需求与必要性。'}</p><p class="small muted">评分只是结构化思考的起点。对重大决策，建议收集外部证据、比较替代方案。</p><button class="btn" onclick="saveDecision()">保存到我的决策档案</button></div>`;
+}
+function saveDecision(){if(!lastDecision)return;db.decisions.unshift(lastDecision);persist();lastDecision=null;toast('已保存决策记录');showTab('决策记录')}
+function renderDecisions(){let el=document.getElementById('decisionList');if(!db.decisions.length){el.innerHTML='<div class="empty">还没有保存的决策记录。</div>';return}el.innerHTML=db.decisions.map(d=>`<div class="item"><div class="row"><span class="pill">${esc(d.category)}</span><span class="small muted">${esc(d.date)}</span></div><h3 style="margin-top:8px">${esc(d.title)}</h3><div class="row"><span class="muted small">${esc(d.verdict)}</span><b>${d.score}/100</b></div><div class="list-actions"><button class="btn ghost" onclick="reviewDecision(${d.id})">填写结果复盘</button><button class="btn outline" onclick="viewDecision(${d.id})">查看详情</button><button class="btn danger" onclick="deleteDecision(${d.id})">删除</button></div><div id="detail${d.id}"></div></div>`).join('')}
+function viewDecision(id){let d=db.decisions.find(x=>x.id===id),el=document.getElementById('detail'+id);el.innerHTML=`<p class="small muted">${esc(d.context||'未填写背景')}</p><p class="small"><b>备选方案：</b>${esc(d.options||'未填写')}</p><p class="small"><b>下一步：</b>${esc(d.next||'未填写')}</p><p class="small"><b>风险预案：</b>${esc(d.riskPlan||'未填写')}</p>`}
+function reviewDecision(id){let d=db.decisions.find(x=>x.id===id);let result=prompt('这项决策后来实际发生了什么？结果如何？');if(result===null)return;d.review=result;d.reviewed=true;persist();renderDecisions();toast('复盘已保存')}
+function deleteDecision(id){if(confirm('确定删除这条决策记录？')){db.decisions=db.decisions.filter(x=>x.id!==id);persist();renderDecisions()}}
+function renderKnowledge(){let q=(document.getElementById('knowledgeSearch').value||'').toLowerCase(),cat=document.getElementById('knowledgeCategory').value;let arr=cards.filter(c=>(cat==='全部'||c[0]===cat)&&c.join(' ').toLowerCase().includes(q));document.getElementById('knowledgeList').innerHTML=arr.map(c=>`<div class="card span-6"><span class="pill">${esc(c[0])}</span><h3>${esc(c[1])}</h3><p class="muted">${esc(c[2])}</p><div class="result"><b class="small">可以马上做</b><p class="small">${esc(c[3])}</p></div></div>`).join('')||'<div class="empty span-12">没有找到相关卡片。</div>'}
+const weekly=['本周是否安排了规律运动和足够睡眠？','是否学习或练习了一项长期有价值的技能？','是否减少了低价值的信息消费？','是否推进了一项能验证真实需求的事情？','是否给家人留出高质量陪伴时间？'];
+function renderWeekly(){document.getElementById('weeklyChecks').innerHTML=weekly.map((x,i)=>`<label class="check"><input type="checkbox" class="weekcheck"><span>${x}</span></label>`).join('');document.getElementById('reviewDate').value=new Date().toISOString().slice(0,10)}
+function saveReview(){let checks=[...document.querySelectorAll('.weekcheck')].map(x=>x.checked);db.reviews.unshift({id:Date.now(),date:document.getElementById('reviewDate').value,checks,good:document.getElementById('reviewGood').value,improve:document.getElementById('reviewImprove').value,next:document.getElementById('reviewNext').value});persist();renderReviews();toast('本周复盘已保存')}
+function renderReviews(){let el=document.getElementById('reviewList');if(!db.reviews.length){el.innerHTML='<div class="empty">还没有复盘记录。</div>';return}el.innerHTML=db.reviews.map(r=>`<div class="item"><b>${esc(r.date)}</b><p class="small muted">完成 ${r.checks.filter(Boolean).length}/5 项</p><p class="small">做得好：${esc(r.good||'—')}</p><p class="small">待改进：${esc(r.improve||'—')}</p><p class="small">下周行动：${esc(r.next||'—')}</p></div>`).join('')}
+function refresh(){document.getElementById('statDecisions').textContent=db.decisions.length;document.getElementById('statReviews').textContent=db.reviews.length;let el=document.getElementById('recentList');el.innerHTML=db.decisions.length?db.decisions.slice(0,3).map(d=>`<div class="item"><div class="row"><b>${esc(d.title)}</b><span class="pill">${d.score}分</span></div><p>${esc(d.category)} · ${esc(d.date)} · ${esc(d.verdict)}</p></div>`).join(''):'<div class="empty">还没有决策记录。试着分析人生中的第一个重要选择。</div>'}
+function exportData(){let blob=new Blob([JSON.stringify(db,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='高性价比人生-个人数据备份.json';a.click();URL.revokeObjectURL(a.href);toast('备份文件已生成')}
+function importData(e){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{let x=JSON.parse(r.result);if(!Array.isArray(x.decisions)||!Array.isArray(x.reviews))throw Error();db=x;persist();renderDecisions();renderReviews();toast('数据恢复成功')}catch(err){alert('文件格式不正确，无法恢复')}};r.readAsText(f)}
+function clearData(){if(confirm('确定清空全部决策和复盘数据？建议先导出备份。')){db={decisions:[],reviews:[]};persist();renderDecisions();renderReviews();toast('本地数据已清空')}}
+function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+initSliders();renderKnowledge();renderWeekly();refresh();renderReviews();
+</script>
+</body>
+</html>
